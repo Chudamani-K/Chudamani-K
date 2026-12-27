@@ -2,6 +2,8 @@
 
 I'm focused on Generative AI and Agentic AI, building Python-based applications powered by LLMs, RAG and multi-agent workflows using LangChain, LangGraph and FastAPI. I also work on retrieval strategies and LLM evaluation to improve application reliability.
 
+**Email:** kamjulachudamani@gmail.com
+
 ## Projects
 
 **[AI Voice Interviewer](https://github.com/Chudamani-K/agentic-voice-interviewer)**
