@@ -1,7 +1,6 @@
 # Hi, I'm Chudamani Kamjula
 
-I'm an MCA graduate looking for entry-level GenAI / AI Engineer roles.
-I build LLM applications in Python using LangGraph, retrieval and FastAPI.
+I'm focused on Generative AI and Agentic AI, building Python-based applications powered by LLMs, RAG and multi-agent workflows using LangChain, LangGraph and FastAPI. I also work on retrieval strategies and LLM evaluation to improve application reliability.
 
 ## Projects
 
