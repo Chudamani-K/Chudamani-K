@@ -6,24 +6,24 @@ I build LLM applications in Python using LangGraph, retrieval and FastAPI.
 ## Projects
 
 **[Self-Correcting Data Analyst](https://github.com/Chudamani-K/self-correcting-data-analyst)**
-Turns a plain-English question into SQL, a chart and a short insight. It retries
-failed queries, asks for approval before expensive ones, and is evaluated on Spider.
+LangGraph application that converts natural-language questions into SQL, generates charts and insights, and supports query retries and human approval.
 
 **[AI Voice Interviewer](https://github.com/Chudamani-K/agentic-voice-interviewer)**
-Runs a mock technical interview by voice or text, from chosen topics or a resume.
-It scores answers against a rubric, asks follow-ups and saves interview history.
+Voice and text-based technical interview simulator that plans questions from a resume or selected topics, evaluates answers, adapts follow-ups and tracks interview history.
 
 **[IT Support Copilot](https://github.com/Chudamani-K/agentic-it-support-copilot)**
-Answers IT questions from company documents with citations, and declines when it
-finds no supporting evidence. Document access depends on the user's role.
+LangGraph-based IT helpdesk assistant that answers questions using hybrid retrieval, document citations and role-based access control.
 
 ## Skills
 
-- **Languages:** Python
-- **LLM and agents:** LangGraph, LangChain model integrations, Gemini, Groq
-- **Retrieval:** ChromaDB, FAISS, BM25, reranking, Sentence Transformers
-- **Backend and data:** FastAPI, Pydantic, PostgreSQL, SQLite
-- **Tools:** Streamlit, pytest
+- **Programming Languages:** Python, SQL
+- **Generative AI:** Large Language Models (LLMs), Prompt Engineering, Structured Outputs, LLM Integration
+- **RAG & Information Retrieval:** Retrieval-Augmented Generation (RAG), Hybrid Search, Semantic Search, BM25, Reciprocal Rank Fusion (RRF), Reranking, Metadata Filtering
+- **Agentic AI:** AI Agents, Multi-Agent Systems, LangGraph, Tool Calling, Workflow Orchestration, Conversational Memory
+- **Frameworks & Libraries:** LangChain, FastAPI, Streamlit, Pydantic
+- **Vector Search & Databases:** FAISS, ChromaDB, SQLite, PostgreSQL
+- **LLM Evaluation:** Evaluation Metrics, Retrieval Evaluation, RAG Evaluation, Benchmarking
+- **Development Tools:** VS Code, Git, GitHub
 
 ## Experience
 
